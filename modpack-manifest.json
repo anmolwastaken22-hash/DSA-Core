@@ -1,0 +1,51 @@
+{
+  "name": "DSA Core",
+  "version": "0.1.0",
+  "minecraft": "1.21.11",
+  "loader": "Fabric",
+  "java": "21",
+  "notes": "Starter companion project. Install Fabric Loader separately in the official Minecraft Launcher.",
+  "suggested_mods": [
+    {
+      "name": "Fabric API",
+      "purpose": "Common dependency for many Fabric mods",
+      "compatibility": "Choose a build explicitly marked Minecraft 1.21.11 + Fabric",
+      "required_for_all_mods": false
+    },
+    {
+      "name": "Sodium",
+      "purpose": "Rendering optimization / FPS",
+      "compatibility": "Choose a build explicitly marked Minecraft 1.21.11 + Fabric"
+    },
+    {
+      "name": "Lithium",
+      "purpose": "Game logic optimization",
+      "compatibility": "Verify a 1.21.11 Fabric build before installing"
+    },
+    {
+      "name": "Entity Culling",
+      "purpose": "Avoid rendering hidden entities",
+      "compatibility": "Verify a 1.21.11 Fabric build before installing"
+    },
+    {
+      "name": "Mod Menu",
+      "purpose": "In-game mod list and config access",
+      "compatibility": "Verify a 1.21.11 Fabric build before installing"
+    },
+    {
+      "name": "AppleSkin",
+      "purpose": "Food and saturation HUD",
+      "compatibility": "Verify a 1.21.11 Fabric build before installing"
+    },
+    {
+      "name": "Zoomify",
+      "purpose": "Zoom controls",
+      "compatibility": "Verify a 1.21.11 Fabric build before installing"
+    }
+  ],
+  "texture_pack": {
+    "name": "DSA Core Clean White UI",
+    "status": "placeholder",
+    "note": "Add your own resource pack ZIP to the Minecraft resourcepacks folder; the desktop companion does not modify game assets."
+  }
+}
